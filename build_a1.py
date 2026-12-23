@@ -876,7 +876,7 @@ blockquote p{margin:0}
 
 if __name__ == "__main__":
     open("goethe-a1-schreiben-30-beispiele.md", "w", encoding="utf-8").write(md())
-    open("goethe-a1-schreiben-30-beispiele.html", "w", encoding="utf-8").write(html_doc())
+    open("index.html", "w", encoding="utf-8").write(html_doc())
     print("tasks:", len(TASKS))
     for i, t in enumerate(TASKS, 1):
         print(i, wc(t["answer"]), t["theme"])

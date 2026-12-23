@@ -10,7 +10,7 @@ Every model answer is 30–38 words and is written to reach the full **10 / 10**
 
 | File | What it is |
 | --- | --- |
-| [`goethe-a1-schreiben-30-beispiele.html`](goethe-a1-schreiben-30-beispiele.html) | **Start here.** Single self-contained HTML file — no internet, no dependencies. Monochrome, Alice typeface (embedded as base64 woff2), print-friendly (A4 / PDF). |
+| [`index.html`](index.html) | **Start here.** Single self-contained HTML file — no internet, no dependencies. Monochrome, Alice typeface (embedded as base64 woff2), print-friendly (A4 / PDF). Served as the GitHub Pages entry point. |
 | [`goethe-a1-schreiben-30-beispiele.md`](goethe-a1-schreiben-30-beispiele.md) | The same content as Markdown, for reading, diffing, or pasting into a notes app. |
 | `build_a1.py` | Generator: task data lives here as Python dicts and renders both files, so MD and HTML can never drift apart. |
 | `alice-latin.woff2` | Font source embedded into the HTML build. |
@@ -86,7 +86,7 @@ The selection walks through the A1 topic areas named in the Goethe *Testbeschrei
 ## Rebuilding
 
 ```bash
-python3 build_a1.py     # writes the .md and .html from the data in the script
+python3 build_a1.py     # writes index.html and the .md from the data in the script
 ```
 
 Edit the `TASKS` list in `build_a1.py` to add or change tasks; word counts and both output files are regenerated automatically.
