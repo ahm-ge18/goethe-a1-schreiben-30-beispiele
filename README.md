@@ -1,5 +1,7 @@
 # Goethe-Zertifikat A1 — Schreiben (Teil 2) · 30 Musteraufgaben
 
+**Live version:** https://ahm-ge18.github.io/goethe-a1-schreiben-30-beispiele/
+
 A self-contained practice pack for the writing part of **Goethe-Zertifikat A1: Start Deutsch 1**, built on the official task format and the official rating criteria. 30 short-message tasks (*kurze Mitteilung*) with model answers, plus the rubric, a sentence bank, and a proofreading checklist.
 
 Every model answer is 30–38 words and is written to reach the full **10 / 10** points of Teil 2.
